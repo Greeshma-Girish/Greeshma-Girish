@@ -23,7 +23,7 @@
 - 💼 **Ex-Intern** @ **Titan Company Limited**
 - ⚡ **Focus:** Web Development, AI-ML  & Problem Solving
 - 🌱 **Learning & Exploring:** Modern Frameworks & Open Source
-- 📫 **Reach Me:** [Email](mailto:greeshma@example.com) • [LinkedIn](https://linkedin.com/in/greeshma) • [Portfolio](https://greeshma.dev)
+- 📫 **Reach Me:** [Email](mailto:greeshma@example.com) • [LinkedIn](https://www.linkedin.com/in/greeshmagirish24/) • [Portfolio](https://greeshma-portfolio-delta.vercel.app/)
 
 ---
 
